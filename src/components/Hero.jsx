@@ -105,7 +105,7 @@ const Hero = () => {
               </div>
 
               {/* Floating badges */}
-              <div className="floating-badge badge-1">
+              {/* <div className="floating-badge badge-1">
                 <div className="badge-content">
                   <div className="badge-icon-circle blue">
                     <svg
@@ -135,9 +135,9 @@ const Hero = () => {
                   </div>
                   <span>Premium Quality</span>
                 </div>
-              </div>
+              </div> */}
 
-              <div className="floating-badge badge-3">
+              {/* <div className="floating-badge badge-3">
                 <div className="badge-content">
                   <div className="badge-icon-circle green">
                     <svg
@@ -151,7 +151,7 @@ const Hero = () => {
                   </div>
                   <span>Global Network</span>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
